@@ -34,7 +34,7 @@ The 2928 site is an excellent resource, however we ran into a few issues followi
 
 
 # Quick Tips
-* If you are new to programming, we recommend you check out the [Java Tutorial](https://www.w3schools.com/java/default.asp) on W3Schools and [Programming](https://2928-frc-programmer-training.readthedocs.io/en/latest/Programming/introProgramming/) section of Team 2928's site. 
+* If you are new to programming, we recommend you check out the [Programming](https://2928-frc-programmer-training.readthedocs.io/en/latest/Programming/introProgramming/) section of Team 2928's site, which in turn heavily references the [Java Tutorial](https://www.w3schools.com/java/default.asp) on W3Schools. 
 * The convention is to consider the side of the Romi with the Raspberry Pi's USB ports the "front" of the robot.
 * When you're looking for something more advanced, you can [install Photon Vision on a Romi](https://2928-frc-programmer-training.readthedocs.io/en/latest/SoftwareInstall/visionSoftware/) and [Romi Installation](https://docs.photonvision.org/en/latest/docs/getting-started/installation/sw_install/romi.html).
  
