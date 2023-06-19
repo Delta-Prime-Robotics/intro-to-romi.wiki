@@ -22,15 +22,15 @@ The 2928 site is an excellent resource, however we ran into a few issues followi
 - [[Lesson 6-Kinematics and Odometry|Lesson-6-Kinematics-and-Odometry]]
 - [[Lesson 7-Romi GPIO|Lesson-7-Romi-GPIO]]
 ## Robot Control Lessons
-- [Lesson 8-Motion PID](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/Control/romiPID/)
-- [Lesson 9-Motion Profiled PID](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/Control/romiProfiledPID/)
-- [Lesson 10-System Identification](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/Control/romiSystemId/)
-- [Lesson 11-Trajectory Following](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/Control/romiTrajectory/)
-- [Lesson 12-State Space Controllers](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/Control/romiStateSpace/) 
+- [[Lesson 11-Motion PID|Lesson-11-Motion-PID]]
+- [[Lesson 12-Motion Profiled PID|Lesson-12-Motion-Profiled-PID]]
+- [[Lesson 13-System Identification|Lesson-13-System-Identification]]
+- [[Lesson 14-Trajectory Following|Lesson-14-Trajectory-Following]]
+- [[Lesson 15-State Space Controllers|Lesson-15-State-Space-Controllers]] 
 ## Vision Programming
-- [Lesson 13-Vision Programming](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/Vision/romiBasicVision/)
-- [Lesson 14-Image Processing](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/Vision/romiImageProcessing/)
-- [Lesson 15-PID and Line Following](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/Vision/romiLineFollow/)
+- [Lesson 21-Vision Programming](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/Vision/romiBasicVision/)
+- [Lesson 22-Image Processing](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/Vision/romiImageProcessing/)
+- [Lesson 23-PID and Line Following](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/Vision/romiLineFollow/)
 
 
 # Quick Tips
