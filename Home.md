@@ -14,13 +14,13 @@ There are many helpful resources for getting started with the Romi.
 # Romi Programming Lesson Code & Notes
 The 2928 site is an excellent resource, however we ran into a few issues following their labs. This wiki will recap those labs (with links to the originals) and the Examples folder will have final code that you can reference if you run into issues. 
 ## Basic Lessons
-- [Lesson 1-Romi Example Code](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/SC/romiExample/)
-- [Lesson 2-Basic Robot Structure](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/SC/romiStructure/)
-- [Lesson 3-Subsystems](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/SC/romiSubsystems/)
-- [Lesson 4-Commands](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/SC/romiCommands/)
-- [Lesson 5-Telemetry](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/SC/romiTelemetry/)
-- [Lesson 6-Kinematics and Odometry](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/SC/romiOdometry/)
-- [Lesson 7-Romi GPIO](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/SC/romiGPIO/) There are no labs for this lesson.
+- [[Lesson 1-Romi Example Code|Lesson-1-Romi-Example-Code]]
+- [[Lesson 2-Basic Robot Structure|Lesson-2-Basic-Robot-Structure]]
+- [[Lesson 3-Subsystems|Lesson-3-Subsystems]]
+- [[Lesson 4-Commands|Lesson-4-Commands]]
+- [[Lesson 5-Telemetry|Lesson-5-Telemetry]]
+- [[Lesson 6-Kinematics and Odometry|Lesson-6-Kinematics-and-Odometry]]
+- [[Lesson 7-Romi GPIO|Lesson-7-Romi-GPIO]]
 ## Robot Control Lessons
 - [Lesson 8-Motion PID](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/Control/romiPID/)
 - [Lesson 9-Motion Profiled PID](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/Control/romiProfiledPID/)
