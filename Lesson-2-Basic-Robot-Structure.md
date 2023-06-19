@@ -1,1 +1,1 @@
-[Original Team 2928 Basic Robot Structure Lesson](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/SC/romiStructure/)
+[Original Basic Robot Structure lesson from Team 2928](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/SC/romiStructure/)
