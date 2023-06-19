@@ -13,24 +13,8 @@ There are many helpful resources for getting started with the Romi.
 
 # Romi Programming Lesson Code & Notes
 The 2928 site is an excellent resource, however we ran into a few issues following their labs. This wiki will recap those labs (with links to the originals) and the Examples folder will have final code that you can reference if you run into issues. 
-## Basic Lessons
-- [[Lesson 1-Romi Example Code|Lesson-1-Romi-Example-Code]]
-- [[Lesson 2-Basic Robot Structure|Lesson-2-Basic-Robot-Structure]]
-- [[Lesson 3-Subsystems|Lesson-3-Subsystems]]
-- [[Lesson 4-Commands|Lesson-4-Commands]]
-- [[Lesson 5-Telemetry|Lesson-5-Telemetry]]
-- [[Lesson 6-Kinematics and Odometry|Lesson-6-Kinematics-and-Odometry]]
-- [[Lesson 7-Romi GPIO|Lesson-7-Romi-GPIO]]
-## Robot Control Lessons
-- [[Lesson 11-Motion PID|Lesson-11-Motion-PID]]
-- [[Lesson 12-Motion Profiled PID|Lesson-12-Motion-Profiled-PID]]
-- [[Lesson 13-System Identification|Lesson-13-System-Identification]]
-- [[Lesson 14-Trajectory Following|Lesson-14-Trajectory-Following]]
-- [[Lesson 15-State Space Controllers|Lesson-15-State-Space-Controllers]] 
-## Vision Programming
-- [[Lesson 21-Vision Programming|Lesson-21-Vision-Programming]]
-- [[Lesson 22-Image Processing|Lesson-22-Image-Processing]]
-- [[Lesson 23-PID and Line Following|Lesson-23-PID-and-Line-Following]]
+
+See the side bar for links to wiki pages for the different lessons.
 
 
 # Quick Tips
