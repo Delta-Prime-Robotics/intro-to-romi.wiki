@@ -1,0 +1,17 @@
+# Introduction
+
+The Romi is a robot sold by [Pololu](https://www.pololu.com/product/4022) that allows teams to practice coding on a much smaller platform than the typical FRC robot. This means coders can write & test code without being limited to time at the build space or locations large enough to accommodate a full-sized robot. 
+
+Delta Prime has some team Romis, but if you're interested in purchasing your own, note the Pololu offers a kit specific for FRC. The primary difference is that the FRC version only comes in red but it does not require soldering. We also recommend getting a second [Romi Caster kit](https://www.pololu.com/product/3532). You will also need a Raspberry Pi and SD card as described in the [WPILib documentation](https://docs.wpilib.org/en/stable/docs/romi-robot/hardware.html).
+
+There are many helpful resources for getting started with the Romi. 
+* The [Pololu website](https://www.pololu.com/product/4022) describes the Romi in detail. Note that this is a general purpose robot that has been adapted for use with WPILib, so not all of the information here is necessary for using the robot in an FRC context. But if you're interested in the gory details, check it out!
+* The [Getting Started with Romi](https://docs.wpilib.org/en/stable/docs/romi-robot/index.html) section of the WPILib documentation discusses how to set up a Romi for use with WPILib. There still seems to be active additions being made to this area of the WPILib docs, so check periodically to see what's new.
+* [Team 2928](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/SC/romiDev/) has great documentation about robot programming in general as well as an intro to programming using Romi. 
+
+
+# Quick Tips
+* The convention is to consider the side of the Romi with the Raspberry Pi's USB ports the "front" of the robot.
+ 
+
+
