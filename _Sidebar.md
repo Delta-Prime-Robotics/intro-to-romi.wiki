@@ -1,4 +1,4 @@
-[[Home]]
+## [[Home]]
 
 ### Basic Lessons
 [[Lesson 1-Romi Example Code|Lesson-1-Romi-Example-Code]]<br/>
