@@ -1,2 +1,14 @@
 [Original Romi Example Code lesson from Team 2928](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/SC/romiExample/)
 
+# Lesson Overview
+Note: Unlike RoboRio code, the Romi code actually runs on the coding computer and sends commands to the Romi over WiFi. So instead of deploying the code, you run it from the WPILib Simulator. 
+
+1. Create a Romi Reference project as described in the WPILib [Programming Romi](https://docs.wpilib.org/en/stable/docs/romi-robot/programming-romi.html) page. Be sure to check **Enable Desktop Support**. If you forget this step, desktop support can be enabled later by editing the `build.gradle` file.
+2. Connect a joystick or gamepad to the computer.
+3. Start the Romi, and once it's running, connect the computer to the Romi's WiFi network (e.g. WPILibPi-####).
+4. Launch the Simulator by pressing `F5` or selecting "Simulate Robot Code" from the WPILib Command Palette.
+5. If this is the first time running the simulator with this project, drag the joystick from the **System Joysticks** window to the first slot in the **Joysticks** window.
+6. Enable Teleop mode by selecting "Teleoperated" from the **Robot State** window.
+7. Use the joystick or gamepad to drive the Romi.
+8. Disable the Romi by selecting "Disabled" from the **Robot State** window. 
+9. Review the description of the different project files in the [original Team 2928 lesson](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/SC/romiExample/).
