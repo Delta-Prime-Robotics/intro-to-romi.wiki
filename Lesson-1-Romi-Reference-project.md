@@ -7,7 +7,8 @@ Note: Unlike RoboRio code, the Romi code actually runs on the coding computer an
 2. Connect a joystick or gamepad to the computer.
 3. Start the Romi, and once it's running, connect the computer to the Romi's WiFi network (e.g. WPILibPi-####).
 4. Launch the Simulator by pressing `F5` or selecting "Simulate Robot Code" from the WPILib Command Palette.
-5. If this is the first time running the simulator with this project, drag the joystick from the **System Joysticks** window to the first slot in the **Joysticks** window.
+5. If this is the first time running the simulator with this project, drag the joystick from the **System Joysticks** window to the first slot (Joystick 0) in the **Joysticks** window.
+6. Check the **Joysticks** window to determine which axes correspond to the controls on the joystick/gamepad. The default Romi Reference project uses axis 1 for forward/reverse, and axis 2 for turning left/right. If necessary, stop the simulator and update the assigned axes in the `getArcadeDriveCommand` method of `RobotContainer.java` and restart the simulator.
 6. Enable Teleop mode by selecting "Teleoperated" from the **Robot State** window.
 7. Use the joystick or gamepad to drive the Romi.
 8. Disable the Romi by selecting "Disabled" from the **Robot State** window. 
