@@ -1,7 +1,7 @@
 ## [[Home]]
 
 ### Basic Lessons
-[[Lesson 1-Romi Example Code|Lesson-1-Romi-Example-Code]]<br/>
+[[Lesson 1-Romi Reference Project|Lesson-1-Romi-Reference-Project]]<br/>
 [[Lesson 2-Basic Robot Structure|Lesson-2-Basic-Robot-Structure]]<br/>
 [[Lesson 3-Subsystems|Lesson-3-Subsystems]]<br/>
 [[Lesson 4-Commands|Lesson-4-Commands]]<br/>
