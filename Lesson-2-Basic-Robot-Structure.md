@@ -3,7 +3,7 @@
 # Primary Robot Files
 
 ## Main.java
-This file is the entry point for the robot code. There is no need to ever modify this file.
+This file is the entry point for the robot code. We don't ever to modify this file.
 
 ## Robot.java
 The robot class maintains the state of the robot and invokes corresponding methods in `RobotContainer`. As with `Main.java`, `Robot.java` rarely needs to be updated, and when it does, it will normally just call through to a method in `RobotContainer`.
@@ -25,4 +25,4 @@ The second lab has you making modifications to the basic Romi code to get a bett
 * Modifying the _DriveTrain_ class to change the distance units from inches to meters.
 * Renaming the _Joystick_ variable.
 
-**Tip**: When renaming the _Joystick_ variable, rather than typing the new name and fixing everywhere that it turns red, click on the variable name and press F2 (or right-click on the variable name and select Rename Symbol). This will rename the variable and everywhere that it's referenced. 
+**Tip**: When renaming the _Joystick_ variable, rather than typing the new name and fixing everywhere that it turns red, you can click on the variable name and press F2 (or right-click on the variable name and select Rename Symbol). This will rename the variable and everywhere that it's referenced. 
