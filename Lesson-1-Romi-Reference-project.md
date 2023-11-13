@@ -3,7 +3,7 @@
 # Lesson Overview
 Note: Unlike RoboRio code, the Romi code actually runs on the coding computer and sends commands to the Romi over WiFi. So instead of deploying the code, you run it from the WPILib Simulator. 
 
-The lab for this lesson involves creating the default Romi Reference project---as described in the WPILib [Programming Romi](https://docs.wpilib.org/en/stable/docs/romi-robot/programming-romi.html) page---and testing it out.
+The lab for this lesson involves creating the default Romi Reference project—as described in the WPILib [Programming Romi](https://docs.wpilib.org/en/stable/docs/romi-robot/programming-romi.html) page—and testing it out.
 
 Review the description of the different project files in the [original Team 2928 lesson](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/SC/romiExample/).
 
