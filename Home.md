@@ -7,7 +7,7 @@ Delta Prime has some team Romis, but if you're interested in purchasing your own
 There are many helpful resources for getting started with the Romi. 
 * The [Pololu website](https://www.pololu.com/product/4022) describes the Romi in detail. Note that this is a general purpose robot that has been adapted for use with WPILib, so not all of the information here is necessary for using the robot in an FRC context. But if you're interested in the gory details, check it out!
 * The [Getting Started with Romi](https://docs.wpilib.org/en/stable/docs/romi-robot/index.html) section of the WPILib documentation discusses how to set up a Romi for use with WPILib. There still seems to be active additions being made to this area of the WPILib docs, so check periodically to see what's new.
-* [Team 2928](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/SC/romiDev/) has great documentation about robot programming in general as well as an intro to programming using Romi. 
+* [Team 2928](https://2928-frc-programmer-training.readthedocs.io/en/latest/) has great documentation about [robot programming in general](https://2928-frc-programmer-training.readthedocs.io/en/latest/Programming/introProgramming/) as well as an [intro to programming using Romi](https://2928-frc-programmer-training.readthedocs.io/en/latest/Romi/SC/romiSCIndex/). 
 * GitHub user czbeatty created a general [into to programming](https://github.com/czbeatty/FRC-Romi-Programming-Course) course using the Romi platform.
 * Information about a Thinkscape course that offers an introduction to programming using Romi can be found [here](https://www.firstinspires.org/robotics/frc/blog/2021-skill-building-update-intro-to-programming-module).
 
